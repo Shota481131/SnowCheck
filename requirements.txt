@@ -1,0 +1,5 @@
+# Streamlit本体。1.58系で動作確認済みです。
+streamlit>=1.58,<2.0
+
+# OpenWeather APIへリクエストを送るために使います。
+requests>=2.34,<3.0
